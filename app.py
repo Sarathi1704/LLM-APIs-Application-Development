@@ -22,7 +22,7 @@ api_key = get_api_key()
 
 with st.sidebar:
     st.header("⚙️ Chat Settings")
-    model_name = st.selectbox("Model", ["gemini-2.5-flash"], index=0)
+    model_name = st.selectbox("Model", ["gemini-3.5-flash-lite"], index=0)
     temperature = st.slider("Temperature", 0.0, 1.0, 0.7, 0.1)
     max_tokens = st.slider("Maximum output tokens", 128, 2048, 512, 128)
     custom_instruction = st.text_area(
